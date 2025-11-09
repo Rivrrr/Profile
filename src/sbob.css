@@ -1,0 +1,51 @@
+/* Gradient: dark by default, light variant when not in dark mode */
+html.dark .gradient-bg {
+    background: linear-gradient(135deg, #071029 0%, #0B1220 50%, #000814 100%);
+}
+html:not(.dark) .gradient-bg {
+    background: linear-gradient(135deg, #6DD5FA 0%, #FFFFFF 60%, #2193B0 100%);
+}
+
+
+.card-hover {
+    transition: all 300ms ease-in-out;
+}
+
+html.dark .card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -6px rgba(10, 20, 40, 0.6), 0 6px 12px -6px rgba(10, 20, 40, 0.45);
+}
+
+html:not(.dark) .card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -6px rgba(2,6,23,0.08), 0 6px 12px -6px rgba(2,6,23,0.06);
+}
+
+.skill-bar {
+    transition: width 1500ms ease-in-out;
+}
+
+/* Override some light utility classes to suit the dark theme without touching markup */
+/* Treat `.bg-white` used in markup as dark panels in this theme */
+/* Panel/card background: dark when in dark mode, white in light mode */
+html.dark .bg-white {
+    background-color: #0B1220 !important;
+    color: #E6EEF8 !important;
+}
+/* Minimal custom CSS - prefer Tailwind utilities for styling and dark variants */
+
+/* Card hover effect kept as a small helper */
+.card-hover {
+    transition: all 300ms ease-in-out;
+}
+
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -6px rgba(2,6,23,0.12), 0 6px 12px -6px rgba(2,6,23,0.08);
+}
+
+.skill-bar {
+    transition: width 1500ms ease-in-out;
+}
+
+/* Removed theme overrides - styling should be handled via Tailwind utilities and dark: variants in HTML */

@@ -1,0 +1,17 @@
+{
+  "name": "profile",
+  "version": "1.0.0",
+  "description": "Personal Profile Website",
+  "scripts": {
+    "build": "tailwindcss -i ./src/sbob.css -o ./src/output.css",
+    "watch": "tailwindcss -i ./src/sbob.css -o ./src/output.css --watch"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.5"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
